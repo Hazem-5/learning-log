@@ -57,10 +57,10 @@ The tracks run in parallel; within a track, work top to bottom.
 - [ ] *Python Distilled*: generators, decorators, context managers
 - [ ] *Python Distilled*, chapter 8 (modules and packages): Project 2 installable with `pyproject.toml`
 
-**🐧 Git and Linux** (3 / 9)
+**🐧 Git and Linux** (4 / 9)
 - [x] Missing Semester: the shell
 - [x] *Pro Git*, chapters 1–2 *(Dec 15)*
-- [ ] Learn Git Branching: introduction sequence
+- [x] Learn Git Branching: introduction sequence *(Dec 19)*
 - [ ] *Pro Git*, chapter 3 (branching), and Learn Git Branching "Ramping Up". From then on, every feature gets its own branch and a pull request
 - [ ] Missing Semester: version control
 - [x] Missing Semester: command-line environment
@@ -92,9 +92,9 @@ The tracks run in parallel; within a track, work top to bottom.
 - [ ] Project 2: core features
 - [ ] Project 2 v1.0: tests with mocked HTTP, CI, README; submitted as CS50P final project
 
-**📚 Practice and reading** (1 / 6)
+**📚 Practice and reading** (2 / 6)
 - [x] 3 Exercism Python exercises *(Dec 15)*
-- [ ] 3 more Exercism Python exercises
+- [x] 3 more Exercism Python exercises *(Dec 19)*
 - [ ] *The Pragmatic Programmer*, chapter 1
 - [ ] *The Pragmatic Programmer*, chapter 2
 - [ ] *The Pragmatic Programmer*, chapter 3

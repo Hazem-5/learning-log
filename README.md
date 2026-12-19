@@ -4,7 +4,7 @@
 > 🎯 **Goal:** a backend working-student job in Germany in 2027.
 
 ![Phase](https://img.shields.io/badge/phase-1%20·%20Python%20core-blue)
-![Progress](https://img.shields.io/badge/phase%201%20progress-7%2F45-informational)
+![Progress](https://img.shields.io/badge/phase%201%20progress-9%2F45-informational)
 ![Gate](https://img.shields.io/badge/phase%201%20gate-Jan%2011%2C%202027-orange)
 ![Python](https://img.shields.io/badge/python-3-3776AB?logo=python&logoColor=white)
 
@@ -39,27 +39,27 @@
 | Track | Done |
 |-------|------|
 | 🐍 Python | 🟡 2 / 11 |
-| 🐧 Git and Linux | 🟡 3 / 9 |
+| 🐧 Git and Linux | 🟡 4 / 9 |
 | 🧪 Testing and tooling | 🟡 1 / 4 |
 | 🧮 Computer science | ⚪ 0 / 5 |
 | 🌐 HTTP | ⚪ 0 / 2 |
 | 🛠️ Projects | ⚪ 0 / 5 |
-| 📚 Practice and reading | 🟡 1 / 6 |
+| 📚 Practice and reading | 🟡 2 / 6 |
 | 🚪 Gate prep | ⚪ 0 / 3 |
 
-**Checklist:** 7 / 45 (≈16%) · **Gate checks:** 0 / 10 · Full list in [ROADMAP.md](ROADMAP.md#checklist)
+**Checklist:** 9 / 45 (≈20%) · **Gate checks:** 0 / 10 · Full list in [ROADMAP.md](ROADMAP.md#checklist)
 
 ### By resource
 
 | Resource | Progress |
 |----------|----------|
-| [CS50P](https://cs50.harvard.edu/python/) lectures | `████░░░░░░` 4 / 10 (Lectures 0–3) |
+| [CS50P](https://cs50.harvard.edu/python/) lectures | `█████░░░░░` 5 / 10 (Lectures 0–4) |
 | CS50P problem sets | `░░░░░░░░░░` 0 / 10 |
 | *Python Distilled* (Beazley) | Chapters 1–3 |
 | [*Pro Git*](https://git-scm.com/book/en/v2) | Chapters 1–2 |
-| [Missing Semester](https://missing.csail.mit.edu/) | The shell · Command-line environment · Debugging and profiling |
-| [Exercism Python](https://exercism.org/tracks/python) | 3 exercises |
-| [Learn Git Branching](https://learngitbranching.js.org/) | Not started |
+| [Missing Semester](https://missing.csail.mit.edu/) | The shell · Shell tools and scripting · Command-line environment · Debugging and profiling |
+| [Exercism Python](https://exercism.org/tracks/python) | 6 exercises |
+| [Learn Git Branching](https://learngitbranching.js.org/) | Introduction Sequence |
 | Algorithm problems | 0 / 20 |
 
 ### Legend
@@ -84,6 +84,15 @@ Details and requirements for each project are in [ROADMAP.md](ROADMAP.md#project
 ## 📝 Log
 
 ### December 2026
+
+#### 2026-12-19
+- **CS50P:** Lecture 4 (libraries). Lectures 0–4 are now done.
+- **Learn Git Branching:** Introduction Sequence
+- **Exercism:** 3 more Python exercises (6 in total)
+
+#### 2026-12-17
+- **Missing Semester:** Course overview + the shell
+- **Missing Semester:** Shell tools and scripting
 
 #### 2026-12-15
 - **CS50P:** Lecture 3 (exceptions). Lectures 0–3 are now done.
