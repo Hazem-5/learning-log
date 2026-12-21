@@ -47,7 +47,7 @@ The tracks run in parallel; within a track, work top to bottom.
 **🐍 Python** (2 / 11)
 - [x] CS50P lectures 0–3 *(Dec 12–15)*
 - [ ] CS50P problem sets 0–3
-- [ ] CS50P lectures 4–5 (libraries, unit tests) and their problem sets
+- [ ] CS50P lectures 4–5 (libraries, unit tests) and their problem sets *(lectures done Dec 19–21; problem sets left)*
 - [ ] CS50P lectures 6–7 (file I/O, regular expressions) and their problem sets
 - [ ] CS50P lecture 8 (OOP) and its problem set
 - [ ] CS50P lecture 9 and its problem set
@@ -61,7 +61,7 @@ The tracks run in parallel; within a track, work top to bottom.
 - [x] Missing Semester: the shell
 - [x] *Pro Git*, chapters 1–2 *(Dec 15)*
 - [x] Learn Git Branching: introduction sequence *(Dec 19)*
-- [ ] *Pro Git*, chapter 3 (branching), and Learn Git Branching "Ramping Up". From then on, every feature gets its own branch and a pull request
+- [ ] *Pro Git*, chapter 3 (branching), and Learn Git Branching "Ramping Up". From then on, every feature gets its own branch and a pull request *(Pro Git ch. 3 done Dec 21; "Ramping Up" left)*
 - [ ] Missing Semester: version control
 - [x] Missing Semester: command-line environment
 - [ ] Missing Semester: data wrangling

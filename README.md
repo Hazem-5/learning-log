@@ -53,12 +53,12 @@
 
 | Resource | Progress |
 |----------|----------|
-| [CS50P](https://cs50.harvard.edu/python/) lectures | `█████░░░░░` 5 / 10 (Lectures 0–4) |
+| [CS50P](https://cs50.harvard.edu/python/) lectures | `██████░░░░` 6 / 10 (Lectures 0–5) |
 | CS50P problem sets | `░░░░░░░░░░` 0 / 10 |
 | *Python Distilled* (Beazley) | Chapters 1–3 |
-| [*Pro Git*](https://git-scm.com/book/en/v2) | Chapters 1–2 |
+| [*Pro Git*](https://git-scm.com/book/en/v2) | Chapters 1–3 |
 | [Missing Semester](https://missing.csail.mit.edu/) | The shell · Shell tools and scripting · Command-line environment · Debugging and profiling |
-| [Exercism Python](https://exercism.org/tracks/python) | 6 exercises |
+| [Exercism Python](https://exercism.org/tracks/python) | 9 exercises |
 | [Learn Git Branching](https://learngitbranching.js.org/) | Introduction Sequence |
 | Algorithm problems | 0 / 20 |
 
@@ -84,6 +84,11 @@ Details and requirements for each project are in [ROADMAP.md](ROADMAP.md#project
 ## 📝 Log
 
 ### December 2026
+
+#### 2026-12-21
+- **CS50P:** Lecture 5 (unit tests). Lectures 0–5 are now done.
+- ***Pro Git*:** Chapter 3 (Git branching)
+- **Exercism:** 3 more Python exercises (9 in total)
 
 #### 2026-12-19
 - **CS50P:** Lecture 4 (libraries). Lectures 0–4 are now done.
